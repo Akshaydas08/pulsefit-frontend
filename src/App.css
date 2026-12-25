@@ -1,0 +1,2 @@
+.page-enter{animation:pageEnter .28s ease-out both}@keyframes pageEnter{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+.MuiDrawer-paper{scrollbar-width:thin;scrollbar-color:#30372c transparent}.MuiCard-root{overflow:hidden}.MuiDialog-paper{border:1px solid #30372c!important;background:#151815!important}.MuiMenuItem-root.Mui-selected{background:rgba(183,243,74,.12)!important}
